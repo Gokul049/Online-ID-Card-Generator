@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ID Card Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="form-box">
+        <h2 style="text-align: center; margin-bottom: 10px;">Fill Your Details</h2>
+
+        <label >Name</label>
+        <input type="text" id="name-input">
+
+        <label>DOB</label>
+        <input type="date" id="dob-input">
+
+        <label>Email</label>
+        <input type="email" id="email-input">
+
+        <label>Phone Number</label>
+        <input type="number" id="number-input">
+
+        <label>Aadhar Number</label>
+        <input type="number" id="aadhar-input">
+
+        <label>PAN Number</label>
+        <input type="text" id="pan-input">
+
+        <label>Upload Photo</label>
+        <input type="file" id="photo-input">
+
+        <label>Address</label>
+        <textarea  id="address-input"></textarea>
+
+        <button id="btnDownload">Download</button>
+        
+    </div>
+
+    <div class="preview">
+        <div id="id-card">
+            <img id="profilePhoto" src="" alt="">
+            <div>
+                <h3>Name : <span id="preview-name">Your Name</span></h3>
+                <p>DOB : <span id="preview-dob">dd-mm-yyyy</span></p>
+                <p>Email : <span id="preview-email">Your Email</span></p>
+                <p>Phone Number : <span id="preview-number">Your Phone Number</span></p>
+                <p>Aadhar Number : <span id="preview-aadhar">Your Aadhar Number</span></p>
+                <p>PAN Number : <span id="preview-pan">Your PAN Number</span></p>
+                <p>Address : <span id="preview-address">Your Address</span></p>
+
+               
+            </div>
+           
+
+        </div>
+    </div>
+    
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/html2canvas"></script>
+<script src="script.js"></script>
+</body>
+</html>
